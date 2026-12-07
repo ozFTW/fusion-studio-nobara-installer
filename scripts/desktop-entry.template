@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=__NAME__
+Comment=__COMMENT__
+Exec=__RUN_FUSION_SH__
+Icon=__ICON__
+Terminal=false
+Type=Application
+Categories=Graphics;Video;Application;
+StartupNotify=true

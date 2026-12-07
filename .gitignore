@@ -1,0 +1,7 @@
+# Blackmagic installers and archives (multi-GB, never commit)
+*.run
+*.zip
+
+# Unpacked installer payload
+fusion-unpacked/
+_*.extracted/
